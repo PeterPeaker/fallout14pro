@@ -39,7 +39,10 @@
   name: job-name-chief-khan
   description: job-description-chief-khan
   playTimeTracker: ChiefKhan
-  whitelisted: false
+  # #Cythisiax Changed - whitelist only now. Khans Representatives on Discord get it on their own, everyone else
+  # asks in #apply-for-whitelist. Having the whitelist skips the 10 hour wait, like other faction leaders
+  whitelisted: true
+  jobWhitelistBypassesRoleTimers: true
   requirements:
   - !type:CharacterSpeciesRequirement
     species:
@@ -91,6 +94,10 @@
     back:
     - N14BoxPlasticFilledRaider
     - MisfitsClothingHeadRedBandana
+    # #Cythisiax Added - Khans are the chem dealers now, every one starts with some stock to sell or hand out
+    - N14Jet
+    - N14Jet
+    - N14Psycho
     belt:
     - Magazine45SubMachineGun
     - Magazine45SubMachineGun
