@@ -1836,7 +1836,7 @@
     mask: N14ClothingMaskBreather
     outerClothing: N14ClothingOuterCombatArmorChinese
     belt: M14ClothingBeltRaider308LongMagMilitary
-    back: N14ClothingBackpackDuffelSalvage
+    back: M14ClothingDuffelbagRandomFill
     pocket1: N14RaiderStash
 
 #MARK: Melee
